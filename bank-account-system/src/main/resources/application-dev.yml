@@ -1,0 +1,16 @@
+#spring:
+#  jpa:
+#    hibernate:
+#      ddl-auto: validate      # auto-update schema while developing
+#    show-sql: false       # show SQL logs for debugging
+#    properties:
+#      hibernate:
+#        dialect: org.hibernate.dialect.MySQL8Dialect
+#
+#logging:
+#  level:
+#    org.hibernate.SQL: debug
+#    org.hibernate.type.descriptor.sql.BasicBinder: trace
+#
+#server:
+#  port: 8081                # dev server port

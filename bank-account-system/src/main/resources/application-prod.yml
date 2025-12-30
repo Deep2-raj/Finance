@@ -1,0 +1,11 @@
+#spring:
+#  jpa:
+#    hibernate:
+#      ddl-auto: update       # no schema changes in production
+#    show-sql: true        # don’t log SQL
+#    properties:
+#      hibernate:
+#        dialect: org.hibernate.dialect.MySQL8Dialect
+#
+#server:
+#  port: 8080                # different port for production
